@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-25T21:39:33.923Z",
+  "updatedAt": "2026-12-01T01:57:59.826Z",
   "entries": [
     {
       "id": "dcaccd9c-3545-4a8a-b68c-57b49bcf853d",
@@ -110,6 +110,20 @@
         "es": {
           "story": "Es agridulce que haya tenido la oportunidad de trabajar más de cerca con Manuel en los últimos meses, porque eso me permitió conocer lo genuinamente cálida que era su persona. Tengo el corazón roto por su familia, de quien hablaba tan seguido. En cada llamada que teníamos, platicábamos de las aventuras o salidas que estábamos planeando con nuestros hijos, y parecía que podía tener una conversación amena con cualquiera. Además de eso, era increíblemente servicial y un gran compañero de equipo, y tuve mucha suerte de contar con su apoyo cuando nos topábamos con problemas complicados. Agradezco el tiempo en que pude conocerlo un poquito mejor. Espero que nuestras palabras le den a su familia aunque sea un pequeño vistazo de lo apreciado y estimado que era por las personas con quienes trabajaba durante el tiempo que tenía que pasar lejos de ellos.",
           "context": "Compañero de trabajo"
+        }
+      }
+    },
+    {
+      "id": "f2e56aad-519f-4af5-a8c8-17a958135262",
+      "createdAt": "2026-11-30T18:02:48.13728+00:00",
+      "signature": "William Holcomb",
+      "original": "Manuel brought the warmth and kindness to the table in every aspect of this business.  To get the chance to work on a call one-on-one with him was full of laughter while getting the work completed too.  He was more like family to me than a coworker for sure and I will miss him immensely.",
+      "contextOriginal": "Coworker from Bluesky",
+      "source": "en",
+      "translations": {
+        "es": {
+          "story": "Manuel aportaba calidez y bondad en cada aspecto de este negocio. Tener la oportunidad de trabajar con él en una llamada, uno a uno, era estar lleno de risas y, al mismo tiempo, sacar el trabajo adelante. Sin duda, para mí era más como de la familia que un compañero de trabajo, y lo voy a extrañar muchísimo.",
+          "context": "Compañero de trabajo de Bluesky"
         }
       }
     }
