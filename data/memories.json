@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T01:57:59.826Z",
+  "updatedAt": "2026-12-03T07:11:54.133Z",
   "entries": [
     {
       "id": "dcaccd9c-3545-4a8a-b68c-57b49bcf853d",
@@ -124,6 +124,20 @@
         "es": {
           "story": "Manuel aportaba calidez y bondad en cada aspecto de este negocio. Tener la oportunidad de trabajar con él en una llamada, uno a uno, era estar lleno de risas y, al mismo tiempo, sacar el trabajo adelante. Sin duda, para mí era más como de la familia que un compañero de trabajo, y lo voy a extrañar muchísimo.",
           "context": "Compañero de trabajo de Bluesky"
+        }
+      }
+    },
+    {
+      "id": "785bf12f-f7e2-4624-ab97-9f19dd59300d",
+      "createdAt": "2026-12-02T14:35:10.148485+00:00",
+      "signature": "Dmitriy Hanzha",
+      "original": "It was a pleasure working with Manuel. He brought positive energy to every conversation and made even the busiest workdays a little brighter. I will always remember how he took the time on every call to ask everyone how they were doing and how their day was going. Sending my heartfelt condolences and strength to his family. He will not be forgotten.",
+      "contextOriginal": "Coworker",
+      "source": "en",
+      "translations": {
+        "es": {
+          "story": "Fue un placer trabajar con Manuel. Traía energía positiva a cada conversación y hacía que hasta los días de trabajo más pesados fueran un poquito más alegres. Siempre recordaré cómo, en cada llamada, se tomaba el tiempo de preguntarle a todos cómo estaban y cómo les iba en su día. Envío mis más sentidas condolencias y mucha fortaleza a su familia. No será olvidado.",
+          "context": "Compañero de trabajo"
         }
       }
     }
