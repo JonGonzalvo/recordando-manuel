@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:11:54.133Z",
+  "updatedAt": "2026-12-08T18:18:31.136Z",
   "entries": [
     {
       "id": "dcaccd9c-3545-4a8a-b68c-57b49bcf853d",
@@ -138,6 +138,20 @@
         "es": {
           "story": "Fue un placer trabajar con Manuel. Traía energía positiva a cada conversación y hacía que hasta los días de trabajo más pesados fueran un poquito más alegres. Siempre recordaré cómo, en cada llamada, se tomaba el tiempo de preguntarle a todos cómo estaban y cómo les iba en su día. Envío mis más sentidas condolencias y mucha fortaleza a su familia. No será olvidado.",
           "context": "Compañero de trabajo"
+        }
+      }
+    },
+    {
+      "id": "07285625-3606-4811-8a85-9fc7e6bf8701",
+      "createdAt": "2026-12-08T16:04:28.762445+00:00",
+      "signature": "Katie Flynn",
+      "original": "I had the pleasure of working with Manuel  for a short time this year as I transitioned to a new team. From the start, Manuel’s kindness and sincerity were evident in every interaction. He always made a point to say hello and check in with everyone, ask about their families, share a laugh or lend his time and expertise when a team member needed help, even when it wasn’t his job to do so. As I prepared for maternity leave, Manuel was the first to insist I let him know when the baby arrived and share a picture. Manuel, the way you treated others left a lasting impression. You will be so missed.",
+      "contextOriginal": "Coworker",
+      "source": "en",
+      "translations": {
+        "es": {
+          "story": "Tuve el gusto de trabajar con Manuel por un breve tiempo este año, mientras hacía mi transición a un nuevo equipo. Desde el principio, la amabilidad y la sinceridad de Manuel se notaban en cada interacción. Siempre se tomaba el tiempo de saludar y preguntar cómo estaban todos, preguntar por sus familias, compartir una risa o dedicar su tiempo y su experiencia cuando alguien del equipo necesitaba ayuda, aunque no le correspondiera hacerlo. Cuando me preparaba para mi licencia de maternidad, Manuel fue el primero en insistir en que le avisara cuando naciera el bebé y le compartiera una foto. Manuel, tu manera de tratar a los demás dejó una huella duradera. Te vamos a extrañar muchísimo.",
+          "context": "Compañera de trabajo"
         }
       }
     }
